@@ -2,6 +2,8 @@
 
 **Flip-arena** is an ultimate real-time multiplayer grid battle game with smooth 60 FPS gameplay, comprehensive sound effects, and competitive features.
 
+![alt text](image.png)
+
 ## 🌐 Play Online Now!
 
 **🎮 Live Demo:** [https://flip-arena-client.onrender.com](https://flip-arena-client.onrender.com)
