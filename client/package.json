@@ -1,0 +1,20 @@
+{
+  "name": "flip-arena-client",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Flip-arena game client",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["game", "multiplayer"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "socket.io-client": "^4.6.1"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}

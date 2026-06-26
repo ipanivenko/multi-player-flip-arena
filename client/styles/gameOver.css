@@ -1,0 +1,117 @@
+
+#game-over-screen {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: radial-gradient(circle at top, #141a3a, #0a0d1c);
+  font-family: Inter, system-ui, sans-serif;
+  color: #fff;
+
+  z-index: 3000;
+}
+
+#game-over-screen .container {
+  width: min(92%, 520px);
+  padding: 32px 36px;
+
+  background: linear-gradient(180deg, #141a3a, #0f1228);
+  border-radius: 22px;
+
+  text-align: center;
+
+  box-shadow:
+    0 30px 60px rgba(0,0,0,0.6),
+    0 0 0 1px rgba(255,255,255,0.05);
+}
+
+#game-over-screen h1 {
+  font-size: 36px;
+  margin-bottom: 16px;
+  letter-spacing: 2px;
+
+  background: linear-gradient(90deg, #6cf, #9f6);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+#winner-display {
+  margin-bottom: 24px;
+}
+
+#winner-display h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffd85c;
+}
+
+#final-scores {
+  margin-bottom: 28px;
+}
+
+#final-scores h3 {
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.7;
+  margin-bottom: 12px;
+}
+
+#play-again-btn, #start-over-btn{
+  width: 100%;
+  padding: 14px;
+
+  border-radius: 16px;
+  border: none;
+
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+
+  cursor: pointer;
+
+  background: linear-gradient(90deg, #6cf, #9f6);
+  color: #0a0d1c;
+}
+
+#play-again-btn:hover, #start-over-btn:hover {
+  filter: brightness(1.05);
+}
+
+#play-again-btn:disabled, #start-over-btn:disabled{
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+#start-over-btn {
+  margin-top: 5px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  #game-over-screen .container {
+    padding: 24px 20px;
+  }
+
+  #game-over-screen h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  #winner-display h2 {
+    font-size: 18px;
+  }
+
+  #final-scores h3 {
+    font-size: 13px;
+  }
+
+  #play-again-btn {
+    min-height: 48px; /* Touch-friendly */
+    font-size: 15px;
+  }
+}

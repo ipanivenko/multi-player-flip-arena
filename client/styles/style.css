@@ -1,0 +1,133 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hidden {
+  display: none;
+}
+
+#toast-container {
+  position: fixed;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2000;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  pointer-events: none;
+}
+
+
+.toast {
+  background: linear-gradient(180deg, #141a3a, #0f1228);
+  color: #fff;
+
+  padding: 16px 22px;
+  border-radius: 14px;
+
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+
+  min-width: 280px;
+  text-align: center;
+
+  transform: translateY(-12px) scale(0.98);
+  opacity: 0;
+
+  transition: transform 0.22s ease, opacity 0.22s ease;
+}
+
+.toast.show {
+  transform: translateY(0) scale(1);
+  opacity: 1;
+}
+
+.toast.leave {
+  transform: translateY(-12px) scale(0.98);
+  opacity: 0;
+}
+
+#warning-container {
+  position: fixed;
+  top: 48px;                 
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 4000;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  pointer-events: none;
+}
+
+
+.warning {
+  background: linear-gradient(180deg, #5a1a1a, #3a0f0f); 
+  color: #fff5f5;
+
+  padding: 20px 32px;     
+  border-radius: 18px;
+
+  font-size: 17px;        
+  font-weight: 700;
+  letter-spacing: 0.4px;
+
+  min-width: 320px;
+  text-align: center;
+
+  box-shadow:
+    0 30px 60px rgba(0,0,0,0.8),
+    0 0 0 2px rgba(255, 120, 120, 0.6);
+
+  opacity: 0;
+  transform: translateY(-16px) scale(0.96);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+
+.warning.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.warning::before {
+  content: "⚠️ ";
+}
+
+
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  #toast-container {
+    top: 16px;
+    width: 90%;
+  }
+
+  .toast {
+    min-width: unset;
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 14px;
+  }
+
+  #warning-container {
+    top: 32px;
+    width: 90%;
+  }
+
+  .warning {
+    min-width: unset;
+    width: 100%;
+    padding: 16px 20px;
+    font-size: 15px;
+  }
+}

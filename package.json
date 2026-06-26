@@ -1,0 +1,25 @@
+{
+  "name": "flip-arena",
+  "version": "1.0.0",
+  "description": "Flip-arena - Ultimate multiplayer grid battle game with real-time action",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "start:server": "cd server && npm start",
+    "start:client": "cd client && npm run dev"
+  },
+  "keywords": [
+    "game",
+    "multiplayer",
+    "realtime",
+    "websocket",
+    "60fps"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
